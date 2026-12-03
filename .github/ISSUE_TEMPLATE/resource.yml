@@ -1,0 +1,27 @@
+name: 资料建议
+description: 推荐一篇适合 AI Infra 学习的资料或实验
+title: "[资料] "
+labels:
+  - documentation
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 资料链接
+      description: 请提供官方文档、论文或项目维护者发布的链接
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由
+      description: 说明适合哪个学习阶段、解决什么问题以及是否有可运行示例
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 验证信息
+      description: 填写访问日期、版本或你的复现实验结果
+    validations:
+      required: false
