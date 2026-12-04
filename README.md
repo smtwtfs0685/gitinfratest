@@ -6,8 +6,17 @@ AI Infra 学习路线、资料索引与实践实验仓库。
 
 这个仓库面向希望从软件工程、机器学习或云原生基础进入 AI Infrastructure 的学习者。内容围绕 GPU、分布式训练、数据与存储、集群调度、模型服务、可观测性和成本治理组织，优先链接官方文档与可复现实验。
 
+## 使用说明
+
+1. 按目标挑起点。第一次接触 AI Infra 就从[学习路线](docs/roadmap.md)开始；想学推理，先看 [InfraTech 导读](docs/infratech-summary.md)；想写算子或做训练，从 [Lab 01 或 Lab 02](docs/labs.md) 开始。
+2. 从[资料索引](docs/resources.md)选择一篇对应的文章或练习，读完记录一个想验证的问题。
+3. 做一个最小实验，记录设备、版本、命令、基线和结果，再按[每周计划](docs/weekly-plan.md)继续。
+
+可以直接在 GitHub 阅读。[详细使用说明](docs/getting-started.md)包括本地克隆方法、不同硬件条件下的起步路径，以及一条只需 Python 的 KV cache 估算示例。
+
 ## 学习入口
 
+- [AI Infra 系统详解](docs/ai-infra-systems-notes.md)：串起模型、算子、分布式训练、推理与强化学习，附显存和延迟算例。
 - [学习路线](docs/roadmap.md)：按阶段组织知识、产出物和验收标准。
 - [资料索引](docs/resources.md)：官方文档、项目主页和进阶阅读。
 - [实践实验](docs/labs.md)：从单卡基线到多租户 GPU 集群的练习。
