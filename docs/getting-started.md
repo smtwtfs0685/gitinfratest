@@ -8,7 +8,8 @@
 | --- | --- | --- |
 | 对 AI Infra 还没形成整体认识 | [学习路线](roadmap.md) 的阶段 0–1，再读 [博客笔记](ai-infra-blog-notes.md) 和 [术语表](glossary.md) | 一张从输入到 GPU 的数据流图，注明哪一步在 CPU、哪一步在 GPU。 |
 | 想学大模型推理 | [InfraTech 导读](infratech-summary.md) → [配套链接读书笔记](infratech-linked-reading.md) → [实践实验](labs.md) 的 Lab 04 | 一份 KV cache 估算或一次固定负载的推理基线，能解释 TTFT 与 TPOT。 |
-| 想学算子或分布式训练 | [AIInfraGuide 逐章笔记](ai-infra-guide-chapter-notes.md) 的 CUDA 或训练部分 → [实践实验](labs.md) 的 Lab 01 或 Lab 02 | 一张单卡正确性与性能对照表，或同一模型在不同卡数下的步时和显存记录。 |
+| 想学 CUDA 算子开发和性能优化 | [CUDA 专项路线](cuda-learning-path.md) → CPU 前置练习 → NVIDIA 向量加法 → [Lab 01](labs.md) | CPU 布局程序，再做带边界测试的 CUDA 向量加法与一张单卡正确性、性能对照表。 |
+| 想学分布式训练 | [AIInfraGuide 逐章笔记](ai-infra-guide-chapter-notes.md)的训练部分 → [Lab 02](labs.md) | 同一模型在不同卡数下的步时和显存记录。 |
 | 想做部署、调度和运维 | [学习路线](roadmap.md) 的集群和模型服务阶段 → [实践实验](labs.md) 的 Lab 03、04 或 05 | 一份 GPU Job、服务配置或故障时间线，并附日志或指标。 |
 
 [资料索引](resources.md) 适合按主题查官方文档。想追文章里的公式、代码和原始论文，可以打开 [论文与源码笔记](ai-infra-linked-sources.md) 或 [dlog 逐篇索引](dlog-reading-index.md)。
