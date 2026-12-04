@@ -8,13 +8,15 @@ AI Infra 学习路线、资料索引与实践实验仓库。
 
 ## 使用说明
 
-1. 按目标挑起点。第一次接触 AI Infra 就从[学习路线](docs/roadmap.md)开始；想学推理，先看 [InfraTech 导读](docs/infratech-summary.md)；想写算子或做训练，从 [Lab 01 或 Lab 02](docs/labs.md) 开始。
+1. 按目标挑起点。第一次接触 AI Infra 就从[学习路线](docs/roadmap.md)开始；想学推理，先看 [InfraTech 导读](docs/infratech-summary.md)；想写 CUDA 算子，先做 [CUDA 专项路线](docs/cuda-learning-path.md)的前置自测；想做分布式训练，从 [Lab 02](docs/labs.md) 开始。
 2. 从[资料索引](docs/resources.md)选择一篇对应的文章或练习，读完记录一个想验证的问题。
 3. 做一个最小实验，记录设备、版本、命令、基线和结果，再按[每周计划](docs/weekly-plan.md)继续。
 
 可以直接在 GitHub 阅读。[详细使用说明](docs/getting-started.md)包括本地克隆方法、不同硬件条件下的起步路径，以及一条只需 Python 的 KV cache 估算示例。
 
 ## 学习入口
+
+- [CUDA 专项路线](docs/cuda-learning-path.md)：前置知识清单、CPU 入门练习、首个 CUDA kernel 和八周算子训练。
 
 - [AI Infra 系统详解](docs/ai-infra-systems-notes.md)：串起模型、算子、分布式训练、推理与强化学习，附显存和延迟算例。
 - [学习路线](docs/roadmap.md)：按阶段组织知识、产出物和验收标准。
@@ -41,4 +43,4 @@ AI Infra 学习路线、资料索引与实践实验仓库。
 
 ## 许可说明
 
-仓库当前只包含学习笔记、链接和实验说明。引用的外部项目和文档遵循各自许可证。
+仓库包含学习笔记、链接、实验说明和学习示例。引用的外部项目和文档遵循各自许可证。

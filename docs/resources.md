@@ -4,6 +4,8 @@
 
 ## GPU、CUDA 与通信
 
+想按顺序入门 GPU 算子，可先看 [CUDA 专项路线](cuda-learning-path.md)中的前置资料、官方样例和每周验收。
+
 | 主题 | 资料 | 用途 |
 | --- | --- | --- |
 | CUDA 编程模型 | [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/index.html) | GPU 执行模型、内存、kernel 和高级特性 |
