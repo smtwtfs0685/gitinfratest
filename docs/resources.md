@@ -44,6 +44,10 @@
 | NVIDIA Dynamo | [Dynamo](https://github.com/ai-dynamo/dynamo) | 面向大模型推理的分布式服务组件 |
 | TensorRT | [TensorRT Documentation](https://docs.nvidia.com/deeplearning/tensorrt/latest/) | 推理图优化和 GPU 加速 |
 
+### 推理框架延伸阅读
+
+- [InfraTech 仓库导读](infratech-summary.md)：概览推理、训练与性能优化资料，并关联 Nano-vLLM 入门文章和配套 Notebook。
+
 ## 可观测性、可靠性与安全
 
 | 主题 | 资料 | 用途 |
