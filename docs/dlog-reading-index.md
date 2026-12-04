@@ -77,6 +77,10 @@
 | [流水线并行：从 GPipe 到 1F1B 与 Zero Bubble](https://dlog.com.cn/posts/training/pp/theory/) | 围绕切层、微批、激活生命周期、权重一致性和气泡，比较 GPipe、1F1B、Zero Bubble 与 DualPipe。 |
 | [4 卡真实性能对比：DP / TP / PP / CP](https://dlog.com.cn/posts/training/performance/four-gpu/) | 在同机、同负载、三次重复下对比吞吐、步时、峰值显存。约 7B 档的 DP、CP 换了具体策略，解读时应保留这一条件。 |
 
+## 篇内参考资料
+
+[参考论文与配套源码笔记](ai-infra-linked-sources.md) 补充 TileLang GEMM 的可访问脚本、OneFlow/CUB 原始实现资料、NanoFlow 与 SGLang 的异步调度来源，以及 DeepSeek-V3 的训练预算出处。
+
 ## 栏目入口
 
 [手撕算子](https://dlog.com.cn/learn/operators/) · [推理框架](https://dlog.com.cn/learn/inference/) · [训练框架](https://dlog.com.cn/learn/training/) · [算子进阶](https://dlog.com.cn/learn/advanced-kernels/) · [面试面经](https://dlog.com.cn/interviews/) · [学习资料索引](https://dlog.com.cn/resources/)

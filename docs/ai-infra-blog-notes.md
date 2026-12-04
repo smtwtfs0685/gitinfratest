@@ -4,10 +4,15 @@ AIInfraGuide 给出从模型基础到生产部署的知识顺序和验收题。�
 
 - **适合阶段**　有编程基础，准备选修算子、训练或推理方向的学习者。
 - **前置知识**　Python、基本 Linux 命令、矩阵乘法和 PyTorch 张量操作。写 CUDA 示例前补 C/C++ 的指针、编译和链接基础。
-- **阅读范围**　核对了 AIInfraGuide 路线文章的正文、验收标准和参考资料，以及 dlog 首页、主要栏目和其归档列出的 46 篇公开文章。第一篇外链指向的整套课程和第二站未公开的课程模块属于后续阅读范围。资料核对于 2026-12-04。
+- **阅读范围**　覆盖 AIInfraGuide 路线及四个模块的 107 个公开页面、路线直接引用的论文和工具，以及 dlog 首页、主要栏目、46 篇公开文章和精选配套源码。对论文、项目与官方手册采用原始发布页、摘要或相关章节的阅读口径。第二站的非公开内容及二级外链不计入覆盖范围。资料核对于 2026-12-04。
 - **实践材料**　路线文章提供练习题和原始资料索引，dlog 的算子文章包含示例代码，部分进阶文章还附基准或代码入口。本笔记整理资料，未运行算子或复现多卡基准。
 
 [AIInfraGuide 原文](https://caomaolufei.github.io/AIInfraGuide/guides/ai-infra%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/) · [dlog 首页](https://dlog.com.cn/) · [公开文章归档](https://dlog.com.cn/archive/) · [46 篇逐篇阅读索引](dlog-reading-index.md)
+
+## 篇内链接扩展阅读
+
+- [AIInfraGuide 逐章笔记](ai-infra-guide-chapter-notes.md) 覆盖前置基础、CUDA、分布式训练和推理优化四个模块的 107 个页面，区分 75 篇专题正文与 32 个导读或提纲。
+- [参考论文与配套源码笔记](ai-infra-linked-sources.md) 说明路线直接引用的论文、项目、教程和官方文档，并走读 dlog 的 GEMM、OneFlow/CUB、异步调度与训练参考资料。
 
 ## AIInfraGuide 的层次与验收标准
 
