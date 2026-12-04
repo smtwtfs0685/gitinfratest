@@ -16,6 +16,7 @@ AI Infra 学习路线、资料索引与实践实验仓库。
 
 ## 学习入口
 
+- [AI Infra 系统详解](docs/ai-infra-systems-notes.md)：串起模型、算子、分布式训练、推理与强化学习，附显存和延迟算例。
 - [学习路线](docs/roadmap.md)：按阶段组织知识、产出物和验收标准。
 - [资料索引](docs/resources.md)：官方文档、项目主页和进阶阅读。
 - [实践实验](docs/labs.md)：从单卡基线到多租户 GPU 集群的练习。
