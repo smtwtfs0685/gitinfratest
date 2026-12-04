@@ -13,6 +13,8 @@
 
 [资料索引](resources.md) 适合按主题查官方文档。想追文章里的公式、代码和原始论文，可以打开 [论文与源码笔记](ai-infra-linked-sources.md) 或 [dlog 逐篇索引](dlog-reading-index.md)。
 
+[系统详解](ai-infra-systems-notes.md) 适合跟着从模型的数据流读到算子、调度和分布式训练，并用算例验证显存和传输成本。
+
 ## 在本地使用
 
 只阅读时可以直接用 GitHub。需要离线查阅或保存学习记录时，用已安装的 Git 克隆仓库，再用编辑器打开 README。
