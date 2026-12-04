@@ -59,6 +59,11 @@
 | Prometheus | [Prometheus Documentation](https://prometheus.io/docs/introduction/overview/) | 指标采集、查询和告警基础 |
 | Kubernetes 安全 | [Kubernetes Security](https://kubernetes.io/docs/concepts/security/) | 身份、授权、Pod 安全和网络边界 |
 
+## 学习路线与读书笔记
+
+- [AI Infra 学习路线与 dlog 阅读笔记](ai-infra-blog-notes.md) 梳理前置知识、算子、分布式训练与推理部署，并附练习验收方法。
+- [dlog 公开文章逐篇阅读索引](dlog-reading-index.md) 按专题整理 46 篇公开文章的原文链接和阅读要点。
+
 ## 阅读方法
 
 1. 先读概念页，建立组件边界和数据流。
