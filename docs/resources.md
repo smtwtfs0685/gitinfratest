@@ -63,6 +63,8 @@
 
 - [AI Infra 学习路线与 dlog 阅读笔记](ai-infra-blog-notes.md) 梳理前置知识、算子、分布式训练与推理部署，并附练习验收方法。
 - [dlog 公开文章逐篇阅读索引](dlog-reading-index.md) 按专题整理 46 篇公开文章的原文链接和阅读要点。
+- [AIInfraGuide 逐章笔记](ai-infra-guide-chapter-notes.md) 按 107 个站内页面整理完整正文与导读，附每页源文件。
+- [篇内参考论文与配套源码](ai-infra-linked-sources.md) 补充原始论文、官方资料与 dlog 源码走读。
 
 ## 阅读方法
 
